@@ -1,0 +1,52 @@
+wait 4000
+click 656 653
+wait 2500
+click 1043 389
+wait 3000
+click 929 677
+wait 6000
+click 769 602
+wait 20000
+click 206 177
+wait 1500
+click 206 270
+wait 1500
+click 206 366
+wait 2500
+click 977 682
+wait 3000
+click 656 503
+wait 1500
+click 995 676
+wait 3000
+click 769 503
+wait 3000
+click 640 479
+wait 800
+click 656 585
+wait 3000
+click 647 280
+wait 300
+key 78
+wait 200
+key 82
+wait 300
+click 647 353
+wait 300
+key 78
+wait 200
+key 82
+wait 300
+click 647 426
+wait 300
+key 78
+wait 200
+key 82
+wait 800
+click 752 503
+wait 40000
+wait 30000
+wait 40000
+wait 90000
+click 640 648
+wait 8000

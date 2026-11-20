@@ -1,0 +1,8 @@
+{
+  "_comment": "Known copies of the game, keyed by the SHA-256 of SRHK_Data/Managed/Assembly-CSharp.dll.",
+  "b31caf952431f7315edf8b120fba9d0cf868b3000033f3dfffd23c969cf3fdc5": {
+    "id": "steam-3.1.2",
+    "store": "steam",
+    "appid": "346940"
+  }
+}
