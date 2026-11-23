@@ -7,7 +7,7 @@ The same steps by hand. Prerequisites: Python 3.10+, .NET 8 SDK, Visual Studio 2
 
 1. Get netrecomp next to this repo:
    ```
-   git clone https://github.com/sp00nznet/netrecomp ..\netrecomp
+   git clone -b sr-dfhk https://github.com/sp00nznet/netrecomp ..\netrecomp
    ```
 2. Copy the game somewhere writable, e.g. `game\steam-3.1.2\`, and put `steam_appid.txt`
    (the game's Steam app id, from `tools/versions.json`) beside `SRHK.exe`.
@@ -44,6 +44,9 @@ focus is never taken), muted, with scripted input, and has the game save screens
 py -3 tools\hiddenrun.py --prefs "Harebrained Schemes\SRHK" --pref Settings.IsFullScreen=0 --pref Settings.ResolutionFullScreen=0 --secs 300 --shot 60 --out work\run -- game\steam-3.1.2\SRHK.exe -force-d3d11 -screen-width 1280 -screen-height 720
 ```
 
+- Every run sets `NR_NO_STEAM=1` (the Steam API reports not running, so nothing reaches
+  Steam Cloud) and `NR_DATA_DIR=work\userdata` (saves and per-user folders stay in the
+  repo). netrecomp's network policy allows loopback only unless `NR_NET_ALLOW` says more.
 - `-force-d3d11`: D3D9 can't create a device on a desktop that isn't shown, and Unity's
   OpenGL fallback renders black there.
 - `--pref`: Hong Kong keeps its own fullscreen setting in PlayerPrefs and defaults to

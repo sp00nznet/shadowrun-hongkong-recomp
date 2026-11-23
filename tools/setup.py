@@ -21,6 +21,7 @@ import argparse, hashlib, json, os, shutil, subprocess, sys, winreg
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOG = os.path.join(ROOT, "setup.log")
 NETRECOMP_URL = "https://github.com/sp00nznet/netrecomp"
+NETRECOMP_BRANCH = "sr-dfhk"   # Unity 4.x Shadowrun branch (until it is merged to main)
 VERSIONS = json.load(open(os.path.join(ROOT, "tools", "versions.json")))
 ASSUME_YES = False
 STEAM_DIR = "Shadowrun Hong Kong"
@@ -168,7 +169,7 @@ def get_netrecomp():
             say(f"  using {d}")
             return d
     d = os.path.join(ROOT, "tools", "netrecomp")
-    r = run(["git", "clone", "--depth", "1", NETRECOMP_URL, d])
+    r = run(["git", "clone", "--depth", "1", "-b", NETRECOMP_BRANCH, NETRECOMP_URL, d])
     if r.returncode:
         fail(f"netrecomp couldn't be cloned from {NETRECOMP_URL}. Put a checkout next to this repo or set NETRECOMP.")
     return d

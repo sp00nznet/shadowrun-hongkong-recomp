@@ -45,6 +45,7 @@ opening dialogue. Combat not reached yet.
 | Generated C | compiles, about 164 MB |
 | Unity 4.6 exports | 206, 25 more than 4.2/4.3; netrecomp now has them |
 | How far it plays | New Game to the docks scene's opening dialogue (`a1_Docks_s1`) |
+| Retest 2026-11-23 | netrecomp `sr-dfhk` 01c987e (Chronicles/BATTLETECH runtime fixes, fail-closed network policy, Steam API off): New Game to the Hard Landing briefing in `a1_Docks_s1` again, autosave in `work/userdata` ([screenshot](docs/screenshots/retest-sr-dfhk.png)) |
 
 The runtime work it needed and the known gaps are in
 [docs/building.md](docs/building.md#runtime-notes); [ROADMAP.md](ROADMAP.md) is what comes next.

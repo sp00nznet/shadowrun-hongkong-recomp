@@ -95,10 +95,11 @@ def main():
     cmd[0] = os.path.abspath(cmd[0])
     inp = os.path.abspath(a.input or a.out + '_input.txt')
     open(inp, 'w').close()
-    env = dict(os.environ, NR_MUTE='1', NR_INPUT=inp)
+    env = dict(os.environ, NR_MUTE='1', NR_INPUT=inp, NR_NO_STEAM='1',   # Steam API off: no Steam Cloud writes
+               NR_DATA_DIR=os.path.abspath('work/userdata'))           # saves and per-user folders stay in work/
     env.update(kv.split('=', 1) for kv in a.env)
     restore = set_prefs(a.prefs, a.pref) if a.pref else None
-    name = 'netrecomp_hidden'
+    name = f'netrecomp_hidden_{os.getpid()}'   # unique per run
     desk = u32.CreateDesktopW(name, None, None, 0, 0x10000000, None)
     try:
         pi = launch(cmd, name, a.out + '.log', env)
