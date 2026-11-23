@@ -55,6 +55,10 @@ py -3 tools\hiddenrun.py --prefs "Harebrained Schemes\SRHK" --pref Settings.IsFu
 - Append commands to `work\run_input.txt` while it runs. `tools\newgame-input.txt` is the
   command list that goes from the main menu through character creation into the first scene
   at 1280x720 (its first click dismisses the one-time Extended Edition notice).
+- `tools/smoke.sh` plays that list load-tolerantly: it starts once the log shows the main
+  menu, feeds one command at a time with every wait scaled (2.5x on a busy machine), and has
+  the game screenshot itself once the first map loads:
+  `bash tools/smoke.sh "$PWD" "Harebrained Schemes\SRHK" game/steam-3.1.2/SRHK.exe steam-3.1.2/SRHK_Data run 600 2.5`
 
 ## Building from source
 
