@@ -6,6 +6,9 @@ versions: [SemVer](https://semver.org/).
 ## [Unreleased]
 
 ### Added
+- `launcher/launcher.json` and a hand-run installer workflow for
+  recomp-launcher (a private repo: `workflow_dispatch` only, REPO_RULES
+  section 8).
 - `Setup.cmd` and `tools/setup.py` (from shadowrun-returns-recomp): prerequisites (asking
   before installing), finds the game in the Steam library, identifies it by the SHA-256 of
   `Assembly-CSharp.dll`, copies it to `game\<version>\`, recompiles it with netrecomp,
@@ -21,3 +24,10 @@ versions: [SemVer](https://semver.org/).
 ### Changed
 - README in the house order: the setup and version check under Getting Started, the
   other netrecomp games in the introduction.
+
+### Fixed
+- `Setup.cmd` returns `tools\setup.py`'s exit code, and under recomp-launcher
+  (`RECOMP_LAUNCHER=1`) it waits for no key and installs Python without
+  asking: it always paused at the end and always exited 0, so a failed setup
+  looked like a finished one.
+
