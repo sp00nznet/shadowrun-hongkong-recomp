@@ -17,3 +17,7 @@ versions: [SemVer](https://semver.org/).
   its opening dialogue, on Steam 3.1.2. Screenshots in `docs/screenshots/`.
 - `tools/hiddenrun.py`: runs the copy on a hidden desktop, muted, with scripted input and
   in-game screenshots; `tools/newgame-input.txt`, the scripted New Game.
+
+### Changed
+- README in the house order: the setup and version check under Getting Started, the
+  other netrecomp games in the introduction.
