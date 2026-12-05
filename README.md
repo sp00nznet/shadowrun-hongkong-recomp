@@ -57,7 +57,7 @@ Building by hand, usage and hidden-desktop test runs are in
 
 ## Status
 
-**v0.1.0-dev, pre-alpha.** In game: the Extended Edition notice, campaign
+**v0.1.0, pre-alpha.** In game: the Extended Edition notice, campaign
 select, difficulty, character creation, the painted intro and title, the Hard
 Landing briefing loads and autosaves, and the docks scene plays with its
 opening dialogue. Combat not reached yet.
