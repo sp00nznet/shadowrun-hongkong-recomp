@@ -5,10 +5,11 @@ versions: [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-04
+
 ### Added
 - `launcher/launcher.json` and a hand-run installer workflow for
-  recomp-launcher (a private repo: `workflow_dispatch` only, REPO_RULES
-  section 8).
+  recomp-launcher (it builds on pushes and `v*` tags, and a tag's release carries the installers).
 - `Setup.cmd` and `tools/setup.py` (from shadowrun-returns-recomp): prerequisites (asking
   before installing), finds the game in the Steam library, identifies it by the SHA-256 of
   `Assembly-CSharp.dll`, copies it to `game\<version>\`, recompiles it with netrecomp,
