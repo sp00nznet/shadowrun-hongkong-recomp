@@ -13,7 +13,6 @@ isn't used: a Unity game's own code is IL, and the IL is what gets compiled.
 The other Unity games on netrecomp are
 [Shadowrun Returns](https://github.com/sp00nznet/shadowrun-returns-recomp),
 [Dragonfall](https://github.com/sp00nznet/shadowrun-dragonfall-recomp),
-[Chronicles](https://github.com/sp00nznet/shadowrun-chronicles-recomp),
 [Wasteland 2](https://github.com/sp00nznet/wasteland2-recomp),
 [BATTLETECH](https://github.com/sp00nznet/battletech-recomp) and
 [Despotism 3k](https://github.com/sp00nznet/despotism3k-recomp).
@@ -68,7 +67,7 @@ opening dialogue. Combat not reached yet.
 | Generated C | compiles, about 164 MB |
 | Unity 4.6 exports | 206, 25 more than 4.2/4.3; netrecomp now has them |
 | How far it plays | New Game to the docks scene's opening dialogue (`a1_Docks_s1`) |
-| Retest 2026-11-23 | netrecomp `sr-dfhk` 01c987e (Chronicles/BATTLETECH runtime fixes, fail-closed network policy, Steam API off): New Game to the Hard Landing briefing in `a1_Docks_s1` again, autosave in `work/userdata` ([screenshot](docs/screenshots/retest-sr-dfhk.png)) |
+| Retest 2026-11-23 | netrecomp `sr-dfhk` 01c987e (BATTLETECH runtime fixes, fail-closed network policy, Steam API off): New Game to the Hard Landing briefing in `a1_Docks_s1` again, autosave in `work/userdata` ([screenshot](docs/screenshots/retest-sr-dfhk.png)) |
 
 The runtime work it needed and the known gaps are in
 [docs/building.md](docs/building.md#runtime-notes); [ROADMAP.md](ROADMAP.md) is what comes next.
